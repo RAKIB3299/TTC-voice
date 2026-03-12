@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app>
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <servlet>
+        <servlet-name>ThreadListServlet</servlet-name>
+        <servlet-class>ThreadListServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ThreadListServlet</servlet-name>
+        <url-pattern>/threadlist</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ThreadListJsp</servlet-name>
+        <jsp-file>/WEB-INF/jsp/threadlist.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ThreadListJsp</servlet-name>
+        <url-pattern>/threadlistj</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ThreadCreateServlet</servlet-name>
+        <servlet-class>ThreadCreateServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ThreadCreateServlet</servlet-name>
+        <url-pattern>/threadcreate</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CommentListServlet</servlet-name>
+        <servlet-class>CommentListServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CommentListServlet</servlet-name>
+        <url-pattern>/commentlist</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CommentListJsp</servlet-name>
+        <jsp-file>/WEB-INF/jsp/commentlist.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CommentListJsp</servlet-name>
+        <url-pattern>/commentlistj</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CommentCreateServlet</servlet-name>
+        <servlet-class>CommentCreateServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CommentCreateServlet</servlet-name>
+        <url-pattern>/commentcreate</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ThreadEditServlet</servlet-name>
+        <servlet-class>ThreadEditServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ThreadEditServlet</servlet-name>
+        <url-pattern>/threadedit</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ThreadEditJsp</servlet-name>
+        <jsp-file>/WEB-INF/jsp/threadedit.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ThreadEditJsp</servlet-name>
+        <url-pattern>/threadeditj</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ThreadUpdateServlet</servlet-name>
+        <servlet-class>ThreadUpdateServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ThreadUpdateServlet</servlet-name>
+        <url-pattern>/threadupdate</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ThreadDeleteServlet</servlet-name>
+        <servlet-class>ThreadDeleteServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ThreadDeleteServlet</servlet-name>
+        <url-pattern>/threaddelete</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CommentEditServlet</servlet-name>
+        <servlet-class>CommentEditServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CommentEditServlet</servlet-name>
+        <url-pattern>/commentedit</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CommentEditJsp</servlet-name>
+        <jsp-file>/WEB-INF/jsp/commentedit.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CommentEditJsp</servlet-name>
+        <url-pattern>/commenteditj</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CommentUpdateServlet</servlet-name>
+        <servlet-class>CommentUpdateServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CommentUpdateServlet</servlet-name>
+        <url-pattern>/commentupdate</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CommentDeleteServlet</servlet-name>
+        <servlet-class>CommentDeleteServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CommentDeleteServlet</servlet-name>
+        <url-pattern>/commentdelete</url-pattern>
+    </servlet-mapping>
+
+    <error-page>
+        <exception-type>ex.AppException</exception-type>
+        <location>/error.jsp</location>
+    </error-page>
+
+</web-app>

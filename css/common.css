@@ -1,0 +1,94 @@
+/* =========================================
+   全体
+========================================= */
+
+/* ▼ フォント (Noto Sans) */
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background-color: #ffffff;
+}
+/* ▼ Bootstrap の bg-info色（背景の水色）を上書き */
+.bg-info {
+    background-color: #5bc0de !important;
+}
+/* ▼ Bootstrap の text-info色（テキストの水色）を上書き */
+.text-info {
+    color: #009ecb !important;
+}
+
+/* =========================================
+   スレッド一覧ページ用
+========================================= */
+
+/* ▼ スレッド一覧用カード */
+.thread-card {
+    background: linear-gradient(180deg, #ffffff 0%, #f4f9fb 100%); 
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    transition: 0.2s;
+}
+/* ▼ スレッド一覧用カード内のテキスト折り返し対策 */
+.thread-card .card-title,
+.thread-card .card-text {
+    word-break: break-all;
+}
+/* ▼ スレッド一覧用カードのhover時、背景色を変える */
+.thread-card:hover {
+    background: #e3f3f8;
+    cursor:pointer;
+}
+
+/* =========================================
+   コメント一覧ページ用
+========================================= */
+
+/* ▼ スレッドタイトル */
+.thread-card-cm {
+    background: #e3f3f8;
+    border-radius: 8px;
+    padding: 20px;
+    transition: 0.2s;
+}
+/* ▼ コメント一覧用カード */
+.comment-card {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    transition: 0.2s;
+}
+/* ▼ スレッドタイトルとコメント一覧用カード内のテキスト折り返し対策 */
+.thread-card-cm .card-title,
+.thread-card-cm .card-text,
+.comment-card .comment-text {
+    word-break: break-all;
+}
+
+/* コメント一覧のコメント本文 */
+.comment-text {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* コメント一覧の投稿者・日時 */
+.comment-meta {
+  font-size: 0.9rem;
+  color: #92989a;
+}
+
+/* 固定コメントフォーム（commentlist.jsp 専用） */
+.comment-form {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 700px;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  z-index: 10;
+}
